@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>StillDoodle</title>
+    <link rel="stylesheet" href="src/styles.css" />
+  </head>
+  <body>
+    <main class="game-shell" aria-label="StillDoodle">
+      <section class="board-section" aria-label="跳跃游戏画面">
+        <div class="board-frame">
+          <canvas id="board" aria-label="StillDoodle 游戏画面"></canvas>
+          <div class="status-badge" id="status">准备</div>
+        </div>
+      </section>
+
+      <aside class="side-panel" aria-label="游戏信息">
+        <header class="title-block">
+          <p class="eyebrow">Pocket Jump</p>
+          <h1>StillDoodle</h1>
+        </header>
+
+        <section class="stats-grid" aria-label="当前数据">
+          <div class="stat-tile">
+            <span>分数</span>
+            <strong id="score">0</strong>
+          </div>
+          <div class="stat-tile">
+            <span>最高分</span>
+            <strong id="best">0</strong>
+          </div>
+          <div class="stat-tile">
+            <span>高度</span>
+            <strong id="height">0</strong>
+          </div>
+          <div class="stat-tile">
+            <span>连跳</span>
+            <strong id="combo">0</strong>
+          </div>
+          <div class="stat-tile">
+            <span>星星</span>
+            <strong id="stars">0</strong>
+          </div>
+          <div class="stat-tile">
+            <span>道具</span>
+            <strong id="power">无</strong>
+          </div>
+        </section>
+
+        <section class="actions" aria-label="游戏操作">
+          <button id="primary-action" type="button">开始</button>
+          <button id="restart" type="button">重开</button>
+        </section>
+      </aside>
+    </main>
+
+    <script defer src="src/game/doodle.js"></script>
+    <script defer src="src/main.js"></script>
+  </body>
+</html>
